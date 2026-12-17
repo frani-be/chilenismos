@@ -135,13 +135,19 @@ function openBook(index=0){
 function closeBook(){
  setClosed(true)
  cover.focus({preventScroll:true})
+ if(mobile.matches&&book.getBoundingClientRect().top<0)window.scrollTo({top:0,behavior:reduce.matches?'instant':'smooth'})
  $('#announcement').textContent='Portada. Chamullo chileno'
 }
 setClosed(true)
 cover.onclick=()=>openBook(0)
 tabs.forEach((t,i)=>t.onclick=()=>closed?openBook(i*2):turn(i*2,i*2>current?1:-1))
-$('#prev').onclick=()=>turn(current-1,-1)
-$('#next').onclick=()=>turn(current+1)
+function step(sign,focus=false){
+ const target=current+sign
+ if(target<0||target>=total)closeBook()
+ else turn(target,sign,focus)
+}
+$('#prev').onclick=()=>step(-1)
+$('#next').onclick=()=>step(1)
 $('.logo').onclick=()=>closed||closeBook()
 const dialog=$('dialog')
 $('#bio').onclick=()=>dialog.showModal()
@@ -152,7 +158,7 @@ document.addEventListener('keydown',e=>{
  if(closed){if(e.key==='ArrowRight')openBook(0);return}
  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
   const sign=e.key==='ArrowLeft'?-1:1
-  turn(current+sign,sign,pages.contains(document.activeElement))
+  step(sign,pages.contains(document.activeElement))
  }
 })
 let start
@@ -160,7 +166,7 @@ pages.addEventListener('touchstart',e=>{start=e.touches.length===1?e.touches[0]:
 pages.addEventListener('touchend',e=>{
  if(!start)return
  const dx=start.clientX-e.changedTouches[0].clientX
- if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(start.clientY-e.changedTouches[0].clientY)*1.4)turn(current+Math.sign(dx),Math.sign(dx))
+ if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(start.clientY-e.changedTouches[0].clientY)*1.4)step(Math.sign(dx))
  start=null
 })
 turn(0)
