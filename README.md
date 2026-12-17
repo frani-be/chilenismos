@@ -16,6 +16,7 @@ Luego abre `http://localhost:4349`.
 
 ## Navegación
 
+- El cuaderno parte cerrado: un clic en la portada, la flecha derecha o una pestaña lo abre. El logo lo vuelve a cerrar.
 - Pestañas para saltar entre palabras.
 - Flechas en pantalla, flechas del teclado o deslizamiento táctil para pasar de página.
 

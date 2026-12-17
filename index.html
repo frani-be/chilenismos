@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://chamullochileno.cl/">
 <meta property="og:image" content="https://chamullochileno.cl/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/pololo.webp" as="image">
+<link rel="preload" href="assets/portada.webp" as="image">
 <link rel="stylesheet" href="book.css">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23352038'/%3E%3Cpath d='M32 10v44M10 32h44M21 13l22 38M13 21l38 22M43 13L21 51M51 21L13 43' stroke='%23ffba42' stroke-width='5'/%3E%3C/svg%3E">
 </head>
@@ -31,7 +31,7 @@
 </header>
 <main>
  <h1 class="sr">Chamullo chileno: palabras chilenas que cambiaron de sentido</h1>
- <section class="book" aria-label="Cuaderno de palabras">
+ <section class="book closed" aria-label="Cuaderno de palabras">
   <nav class="tabs" aria-label="Palabras">
    <button style="--tab:#a9cf86">Pololo</button>
    <button style="--tab:#d1a7f0">Cachai</button>
@@ -45,6 +45,16 @@
    <button aria-label="Página anterior" id="prev"><svg class="arrow"><use href="#arr"/></svg></button>
    <button aria-label="Página siguiente" id="next"><svg class="arrow"><use href="#arr"/></svg></button>
   </div>
+  <button class="cover" id="cover">
+   <img src="assets/portada.webp" alt="" draggable="false">
+   <span class="frame" aria-hidden="true"></span>
+   <span class="cover-text">
+    <span class="kicker"><svg class="flower" aria-hidden="true"><use href="#aster"/></svg>Cuaderno ilustrado</span>
+    <span class="cover-title">Chamullo <em>chileno.</em></span>
+    <span class="cover-sub">Seis palabras chilenas que cambiaron de sentido</span>
+    <span class="open">Abrir el cuaderno <svg class="arrow" aria-hidden="true"><use href="#arr"/></svg></span>
+   </span>
+  </button>
  </section>
  <div class="sr" aria-live="polite" id="announcement"></div>
 </main>

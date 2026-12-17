@@ -117,16 +117,39 @@ function turn(index,direction=1,focus=false){
  if(focus)fresh[1].querySelector('button').focus({preventScroll:true})
  if(mobile.matches&&$('.book').getBoundingClientRect().top<0)window.scrollTo({top:0,behavior:reduce.matches?'instant':'smooth'})
 }
-tabs.forEach((t,i)=>t.onclick=()=>turn(i*2,i*2>current?1:-1))
+const book=$('.book')
+const cover=$('#cover')
+let closed=true
+function setClosed(value){
+ closed=value
+ book.classList.toggle('closed',value)
+ cover.inert=!value
+ pages.inert=value
+ $('.controls').inert=value
+}
+function openBook(index=0){
+ if(index!==current){current=-1;turn(index)}
+ setClosed(false)
+ setTimeout(()=>{if(!closed)pages.querySelector('.copy button').focus({preventScroll:true})},reduce.matches?0:700)
+}
+function closeBook(){
+ setClosed(true)
+ cover.focus({preventScroll:true})
+ $('#announcement').textContent='Portada. Chamullo chileno'
+}
+setClosed(true)
+cover.onclick=()=>openBook(0)
+tabs.forEach((t,i)=>t.onclick=()=>closed?openBook(i*2):turn(i*2,i*2>current?1:-1))
 $('#prev').onclick=()=>turn(current-1,-1)
 $('#next').onclick=()=>turn(current+1)
-$('.logo').onclick=()=>turn(0,-1)
+$('.logo').onclick=()=>closed||closeBook()
 const dialog=$('dialog')
 $('#bio').onclick=()=>dialog.showModal()
 $('.close').onclick=()=>dialog.close()
 dialog.addEventListener('click',e=>{if(e.target===dialog&&!dialog.matches(':hover'))dialog.close()})
 document.addEventListener('keydown',e=>{
  if(dialog.open||e.ctrlKey||e.metaKey||e.altKey)return
+ if(closed){if(e.key==='ArrowRight')openBook(0);return}
  if(e.key==='ArrowLeft'||e.key==='ArrowRight'){
   const sign=e.key==='ArrowLeft'?-1:1
   turn(current+sign,sign,pages.contains(document.activeElement))
