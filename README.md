@@ -1,6 +1,6 @@
 # Chamullo chileno
 
-Un cuaderno interactivo sobre palabras que usamos todos los días en Chile y que alguna vez significaron otra cosa: pololo, cachai, taco, pega y al tiro.
+Un cuaderno interactivo sobre palabras que usamos todos los días en Chile y que alguna vez significaron otra cosa: pololo, cachai, taco, pega, al tiro y chamullo.
 
 Cada capítulo tiene una ilustración y una ficha con el sentido de origen, el sentido actual y sus fuentes. Si un origen está en discusión o es una leyenda popular, el cuaderno lo dice.
 

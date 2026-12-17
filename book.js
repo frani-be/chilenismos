@@ -43,6 +43,15 @@ const chapters=[
   before:['El disparo','Disparo de un arma de fuego.','Diccionario de la lengua española'],
   after:['La prisa','Rápidamente o sin dilación.','Diccionario de la lengua española'],
   action:'Ver la entrada «tiro»',url:'https://dle.rae.es/tiro'
+ },
+ {
+  word:'chamullo',image:'chamullo',title:'Puro<br><em>chamullo.</em>',tag:'Del caló',color:'#8a2f5e',cloth:'#2c1c34',
+  text:'En caló, la lengua de los gitanos de España, chamullar era simplemente hablar. En Chile, un chamullo es palabrería para impresionar o convencer, y también la mentira con que alguien se justifica.',
+  alt:'Un joven habla sin parar y de su boca sale una cinta de flores y estrellas, mientras una mujer lo escucha de brazos cruzados y con una ceja levantada.',
+  detail:'El diccionario registra chamullar como «hablar» y lo hace venir del caló. De hablar a hablar de más hubo un paso corto. Y ya que estamos en confianza, una confesión: este cuaderno también está chamullado. Las fuentes son de verdad; el tono, puro chamullo.',
+  before:['Chamullar','Hablar.','Diccionario de la lengua española, del caló'],
+  after:['En Chile','Mentira, especialmente la usada para justificarse.','Diccionario de americanismos'],
+  action:'Ver la entrada «chamullo»',url:'https://dle.rae.es/chamullo'
  }
 ]
 const $=s=>document.querySelector(s)
