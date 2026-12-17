@@ -1,4 +1,4 @@
-# Palabras chilenas
+# Chamullo chileno
 
 Un cuaderno interactivo sobre palabras que usamos todos los días en Chile y que alguna vez significaron otra cosa: pololo, cachai, taco, pega y al tiro.
 
