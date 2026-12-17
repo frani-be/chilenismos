@@ -2,7 +2,7 @@ const chapters=[
  {
   word:'pololo',image:'pololo',title:'El pololo<br><em>zumba.</em>',tag:'De origen mapuche',color:'#2f6b3a',cloth:'#2b2438',
   text:'Tu pololo tiene nombre de escarabajo. En Chile, el pololo también es un insecto que vuela al anochecer, zumbando alrededor de la luz y de las flores.',
-  alt:'Un escarabajo verde vuela en círculos alrededor de un farol, sobre una pareja sentada en una banca.',
+  alt:'Un pololo, escarabajo naranjo con franjas negras, vuela en círculos alrededor de un farol, sobre una pareja sentada en una banca.',
   detail:'En 1904, Rodolfo Lenz ya registraba los dos sentidos: el escarabajo que revolotea y el galán que le hace la corte a alguien. Para Lenz, la palabra venía del mapuche y era una imitación del zumbido.',
   before:['El insecto','varios coleópteros que revolotean al anochecer al rededor de la luz o de las flores','Rodolfo Lenz, 1904'],
   after:['La persona','Persona que mantiene con otra una relación afectiva menos formal que el noviazgo.','Diccionario de la lengua española'],
