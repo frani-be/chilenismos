@@ -9,7 +9,7 @@ const chapters=[
   action:'Leer la entrada de Lenz',url:'https://diccionariodechile.cl/entrada/lenz-1904/1151-pololo'
  },
  {
-  word:'cachar',image:'cachai',title:'¿Cachai<br><em>o no?</em>',tag:'Origen discutido',color:'#713381',cloth:'#262038',
+  word:'cachar',image:'cachai',title:'¿Cachai<br><em>o no cachai?</em>',tag:'Origen discutido',color:'#713381',cloth:'#262038',
   text:'Según el Diccionario de americanismos, cachar viene del inglés <i>to catch</i>, «agarrar». En Chile cachamos ideas, y con «¿cachai?» revisamos si quien nos escucha nos está siguiendo.',
   alt:'Una mujer atrapa en el aire una ampolleta encendida mientras se toca la sien.',
   detail:'No todos están de acuerdo con ese origen. El lingüista Johan Gille, siguiendo una idea de Lenz, propone que viene del antiguo verbo catar, que se remonta al latín captare. Por cualquiera de los dos caminos, agarrar con la mano terminó siendo agarrar una idea.',
