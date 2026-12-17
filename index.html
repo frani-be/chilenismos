@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#352038">
+<title>Palabras chilenas que cambiaron de sentido</title>
+<link rel="preload" href="assets/pololo.webp" as="image">
+<link rel="stylesheet" href="book.css">
+<link rel="icon" href="data:,">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="arr" viewBox="0 0 32 32"><path d="M2 16h27M18 5q3 8 11 11-8 3-11 11" fill="none" stroke="currentColor" stroke-width="1.65"/></symbol>
+ <symbol id="aster" viewBox="0 0 60 60"><path d="M30 0v60M0 30h60M15 4l30 52M4 15l52 30M45 4L15 56M56 15L4 45" stroke="currentColor" stroke-width="6"/></symbol>
+</svg>
+<header>
+ <button class="logo" aria-label="Volver al inicio">Palabras <em>chilenas</em></button>
+ <nav aria-label="Personal">
+  <button id="bio">Sobre el cuaderno</button>
+  <a href="https://frani.be" rel="noopener" target="_blank">frani.be <svg class="arrow out"><use href="#arr"/></svg></a>
+ </nav>
+</header>
+<main>
+ <h1 class="sr">Palabras chilenas que cambiaron de sentido</h1>
+ <section class="book" aria-label="Cuaderno de palabras">
+  <nav class="tabs" aria-label="Palabras">
+   <button style="--tab:#a9cf86">Pololo</button>
+   <button style="--tab:#d1a7f0">Cachai</button>
+   <button style="--tab:#ff856b">Taco</button>
+   <button style="--tab:#ffba42">Pega</button>
+   <button style="--tab:#9cc9ec">Al tiro</button>
+  </nav>
+  <div class="pages"></div>
+  <div class="controls">
+   <button aria-label="Página anterior" id="prev"><svg class="arrow"><use href="#arr"/></svg></button>
+   <button aria-label="Página siguiente" id="next"><svg class="arrow"><use href="#arr"/></svg></button>
+  </div>
+ </section>
+ <div class="sr" aria-live="polite" id="announcement"></div>
+</main>
+<footer><span>Un cuaderno de Frani B.</span><svg><use href="#aster"/></svg><span>Santiago, Chile</span></footer>
+<dialog aria-labelledby="me">
+ <button aria-label="Cerrar" class="close">×</button>
+ <svg class="flower"><use href="#aster"/></svg>
+ <h2 id="me">Palabras que <em>cambiaron.</em></h2>
+ <p>Palabras que usamos todos los días en Chile y que alguna vez significaron otra cosa. Cada capítulo cuenta de dónde viene una palabra y cita sus fuentes. Si un origen está en discusión, lo decimos.</p>
+ <p>Las ilustraciones son de referencia y fueron generadas con IA.</p>
+ <nav><a href="https://frani.be" target="_blank" rel="noopener">Un proyecto de Frani B. ↗</a></nav>
+</dialog>
+<script src="book.js"></script>
+</body>
+</html>
